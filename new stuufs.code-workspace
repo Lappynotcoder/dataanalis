@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "../../../Build Web"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"iostream": "cpp"
+		}
+	}
+}
