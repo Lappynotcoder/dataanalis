@@ -41,3 +41,5 @@ output_file = r"D:\New Stuff\Python\excel python\data_mahasiswa_revisi.xlsx"
 data.to_excel(output_file, index=False)
 
 print(f"\nFile hasil telah disimpan ke: {output_file}")
+
+#pesan baru
